@@ -76,7 +76,7 @@ setup(
         "checklist==0.0.11",
         "wandb>=0.10.0,<0.13.0",
         "huggingface_hub>=0.0.16",
-        "datasets>=1.2.1,<2.0",
+        "datasets>=1.2.1,<6.0",
         "dill",
         "base58",
         "sqlitedict",
