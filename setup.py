@@ -72,7 +72,7 @@ setup(
         "filelock>=3.0,<3.2",
         "lmdb",
         "more-itertools",
-        "termcolor==1.1.0",
+        "termcolor==3.3.0",
         "checklist==0.0.11",
         "wandb>=0.10.0,<0.13.0",
         "huggingface_hub>=0.0.16",
